@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101C36">
+<title>BICHRI ASSISTANCE</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#0b1427;color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;
+}
+header{
+ padding:25px 18px;background:#101c36;
+ border-bottom:1px solid #b99550;
+}
+.logo{color:#e5c477;font-size:24px;font-weight:bold}
+.subtitle{color:#c7cedb;font-size:13px;margin-top:7px}
+main{padding:20px;max-width:650px;margin:auto}
+h2{color:#e5c477}
+.welcome{
+ background:#172744;border:1px solid #9d8148;
+ padding:20px;border-radius:16px;margin-bottom:22px;
+}
+textarea{
+ width:100%;height:110px;border-radius:12px;
+ padding:13px;font-size:16px;border:1px solid #9d8148;
+ background:#172744;color:white;
+}
+button{
+ background:#d8b76e;color:#101c36;
+ border:0;border-radius:10px;padding:14px;
+ font-size:16px;font-weight:bold;width:100%;
+ margin-top:12px;
+}
+.tools{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:12px;
+}
+.tool{
+ background:#172744;border:1px solid #34445e;
+ padding:18px 10px;border-radius:12px;text-align:center;
+}
+.tool span{display:block;font-size:25px;margin-bottom:9px}
+footer{text-align:center;color:#aab4c5;padding:25px;font-size:12px}
+#answer{white-space:pre-wrap;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">✦ BICHRI ASSISTANCE</div>
+ <div class="subtitle">L'intelligence artificielle à votre portée.</div>
+</header>
+<main>
+ <div class="welcome">
+  <h2>Bienvenue chez BICHRI</h2>
+  <p>Votre espace intelligent pour apprendre, créer et avancer.</p>
+ </div>
+ <h2>Votre assistant IA</h2>
+ <textarea id="question" placeholder="Écrivez votre question ici..."></textarea>
+ <button onclick="ask()">Envoyer une question</button>
+ <div class="welcome" id="result" style="display:none;margin-top:18px">
+  <h2>Réponse</h2>
+  <div id="answer"></div>
+ </div>
+ <h2>Nos services</h2>
+ <div class="tools">
+  <div class="tool"><span>🎨</span>Création d'images</div>
+  <div class="tool"><span>🎬</span>Création de vidéos</div>
+  <div class="tool"><span>🎙️</span>Assistant vocal</div>
+  <div class="tool"><span>📄</span>Documents PDF</div>
+  <div class="tool"><span>🎓</span>Formation</div>
+  <div class="tool"><span>💼</span>Emploi et CV</div>
+  <div class="tool"><span>💰</span>Gestion financière</div>
+  <div class="tool"><span>🌍</span>Traduction</div>
+  <div class="tool"><span>📰</span>Actualités</div>
+  <div class="tool"><span>📅</span>Agenda</div>
+  <div class="tool"><span>🛍️</span>BICHRI MARKET</div>
+  <div class="tool"><span>👥</span>Communauté</div>
+ </div>
+</main>
+<footer>© 2026 BICHRI ASSISTANCE — Tous droits réservés</footer>
+<script>
+function ask(){
+ const q=document.getElementById("question").value.trim();
+ if(!q){alert("Écrivez d'abord votre question.");return;}
+ document.getElementById("result").style.display="block";
+ document.getElementById("answer").textContent=
+ "Votre question a été enregistrée dans cette démonstration. La connexion à la véritable intelligence artificielle sera ajoutée dans la prochaine étape.";
+}
+</script>
+</body>
+</html>
